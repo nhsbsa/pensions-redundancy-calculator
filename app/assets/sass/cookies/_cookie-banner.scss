@@ -62,7 +62,7 @@
 }
 
 
-@include mq($from: desktop) {
+@media (min-width: 61.875em) {
   .nhsuk-cookie-banner li {
     display: inline;
     margin-right: 20px;
